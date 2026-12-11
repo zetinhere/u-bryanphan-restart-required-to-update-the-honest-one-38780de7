@@ -1,5 +1,9 @@
 # Restart Required to Update: The Honest One-Line Popup
 
+![make.fun · u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)
+![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/zetinhere/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/zetinhere/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/reward.svg)
+
 make.fun entry for
 [u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/c/u-bryanphan-restart-required-to-update-the-honest-one-38780de7).
 
