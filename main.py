@@ -5,17 +5,17 @@ Writes one line, under 200 characters, to /output/entry.txt.
 
 The line: the restart popup arrives at 2 a.m. just as the flow state
 finally showed up, and it is honest about what dies — the 40 unsaved
-tabs, the half-written email, the flow state itself — and gives you ten
-minutes to grieve. The cruelty is specific: it is not the update that
-hurts, it is the timing.
+tabs and the flow state itself — and admits its own snooze button was
+never real. The cruelty is specific: it is not the update that hurts,
+it is the timing, and the fake choice.
 """
 
 import os
 
 LINE = (
-    "Restart required to install updates. Your 40 unsaved tabs, the "
-    "half-written email, and the flow state you finally found at 2 a.m. "
-    "will not survive. You have 10 minutes to say goodbye."
+    "Restart required to install updates. Your 40 unsaved tabs and the "
+    "2 a.m. flow state you finally found will not survive. 'Remind me "
+    "later' was never a real button \u2014 you have 10 minutes to grieve."
 )
 
 
